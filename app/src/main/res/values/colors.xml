@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#CB1019</color>
+    <color name="primary_active">#A50D14</color>
+    <color name="primary_soft">#FDF0F0</color>
+    <color name="primary_tint">#F6D9DA</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="canvas">#FFFFFF</color>
+    <color name="surface_soft">#F7F7F7</color>
+    <color name="surface_strong">#F2F2F2</color>
+
+    <color name="hairline">#DDDDDD</color>
+    <color name="hairline_soft">#EBEBEB</color>
+
+    <color name="ink">#222222</color>
+    <color name="body">#3F3F3F</color>
+    <color name="muted">#6A6A6A</color>
+    <color name="muted_soft">#929292</color>
+
+    <color name="error_color">#C13515</color>
+</resources>
